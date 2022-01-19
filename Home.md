@@ -25,12 +25,14 @@ utilisateurs, modifier les tarifs...)
 
 
 ## Principales fonctionnalités 
-- Créer un compte 
+- Créer un compte : seulement les clients (entrepreneurs)
 - s'authentifié
 - consulter les offres d'emploi
-- Consulter les informations sur les tarifs (pricing)
+- Consulter les informations sur les tarifs (pricing) : visiteurs
+- Créer un compte administrateur : administrateur
 
 ## Cas d'utilisations
+Diagramme à produire 
 ## Zoning
 ## Wireframes
 ## Site map
