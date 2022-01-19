@@ -6,6 +6,7 @@ et des PME (Petite et Moyenne Entreprise). En tant que produit : l'application v
 les chefs d'entreprises, en tant qu'outil pour les TPE les chefs d'entreprises, eux mêmes
 peuvent suivre la comptabilité, dans les PME par contre l'utilisateur peut être un
 comptable interne ou externe à l'entreprise selon sa taille.
+Application SaaS (software as a service) qui est proposé par abonnement.
 
 ## benchmark, étude de concurrence
 Messages important à mettre en avant : 
