@@ -20,9 +20,16 @@ Messages important à mettre en avant :
 - Visiteurs/anonyme/internautes : identifie les utilisateurs qui ne sont pas authentifié
 - Comptable : qu'il soit interne ou externe, qu'il soit le chef d'entreprise lui-même
 - Client : c'est celui qui paye, qui s'abonne à la plateforme
+- Administrateur : C'est celui qui administre la plateforme (gérer les comptes 
+utilisateurs, modifier les tarifs...)
 
 
 ## Principales fonctionnalités 
+- Créer un compte 
+- s'authentifié
+- consulter les offres d'emploi
+- Consulter les informations sur les tarifs (pricing)
+
 ## Cas d'utilisations
 ## Zoning
 ## Wireframes
