@@ -33,8 +33,21 @@ utilisateurs, modifier les tarifs...)
 
 ## Cas d'utilisations
 Diagramme à produire 
+
 ## Zoning
+Pas seulement réaliser les schémas/diagramme mais les expliquer à l'oral et à l'écrit
+dans le dossier projet : Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+
 ## Wireframes
+Pas seulement réaliser les schémas/diagramme mais les expliquer à l'oral et à l'écrit
+dans le dossier projet : Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+
 ## Site map
+Pas seulement réaliser les schémas/diagramme mais les expliquer à l'oral et à l'écrit
+dans le dossier projet : Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+représenttion graphique de l'ensemble des écrans de l'application avec une indication du
+parcours de l'utilisateur d'un écran à l'autre
+Autre représentation du site map : fichier XML, plan du site
+
 ## Charte graphique
 
